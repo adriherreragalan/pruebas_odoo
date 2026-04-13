@@ -1,0 +1,16 @@
+<odoo>
+    <record id="view_form_prueba_fichajes_empleados" model="ir.ui.view">
+        <field name="name">prueba.fichajes.empleados.form</field>
+        <field name="model">prueba.fichaje.empleados</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="description"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>
